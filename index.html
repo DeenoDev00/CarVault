@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CarVault – Startsida</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Inter&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">CarVault</div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Hem</a></li>
+        <li><a href="member.html">Bli medlem</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="sr-only">CarVault – Alla bilar</h1>
+
+    <!-- Favoriter -->
+    <section class="favorites">
+      <h2>Dina favoriter</h2>
+      <div class="favorites-list" id="favorites">
+        <p>Du har inga favoriter än ⭐</p>
+      </div>
+    </section>
+
+    <!-- Alla bilar -->
+    <section class="car-list">
+      <h2>Alla bilar</h2>
+      <div class="grid" id="carGrid">
+        <!-- Bilarna laddas in med JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 CarVault | Kontakt: info@carvault.com</p>
+  </footer>
+
+  <!-- Script -->
+  <script>
+    // Hämta container
+    const carGrid = document.getElementById("carGrid");
+
+    // Hämta bilar från JSON
+    fetch("data/cars.json")
+      .then(res => res.json())
+      .then(cars => {
+        carGrid.innerHTML = ""; // rensa ev. gammalt innehåll
+        cars.forEach(car => {
+          carGrid.innerHTML += `
+            <article class="car-card">
+              <img src="${car.image}" alt="${car.year} ${car.name}">
+              <h3>${car.name}</h3>
+              <p>Årsmodell: ${car.year} · ${car.power}</p>
+              <p class="short-desc">${car.description}</p>
+              <a class="btn" href="car.html?id=${car.id}">Mer info</a>
+            </article>
+          `;
+        });
+      })
+      .catch(err => {
+        carGrid.innerHTML = "<p>Kunde inte ladda bilarna just nu.</p>";
+        console.error("Fel vid hämtning av bilar:", err);
+      });
+  </script>
+
+  <script src="scripts/index.js"></script>
+
+</body>
+</html>

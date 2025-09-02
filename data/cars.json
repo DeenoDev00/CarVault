@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "name": "BMW M3 Competition",
+    "year": 2020,
+    "power": "480 hk",
+    "description": "Sportig körkänsla, perfekt balans mellan vardag och bana.",
+    "image": "assets/img/ComingSoon.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Audi RS6 Avant",
+    "year": 2021,
+    "power": "600 hk",
+    "description": "Vardagsvagn med supercar-prestanda i kombikläder.",
+    "image": "assets/img/ComingSoon.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Nissan GT-R",
+    "year": 2019,
+    "power": "570 hk",
+    "description": "Ikonisk japansk prestanda — raket på raksträckan.",
+    "image": "assets/img/ComingSoon.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Porsche 911 Carrera",
+    "year": 2022,
+    "power": "385 hk",
+    "description": "Klassikern som alltid levererar i körupplevelse.",
+    "image": "assets/img/ComingSoon.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Mercedes-AMG GT",
+    "year": 2020,
+    "power": "523 hk",
+    "description": "Lyx och kraft i ett kompakt sportpaket.",
+    "image": "assets/img/ComingSoon.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Ford Mustang",
+    "year": 2021,
+    "power": "450 hk",
+    "description": "Amerikansk muskel — klassiker med modern twist.",
+    "image": "assets/img/ComingSoon.jpg"
+  },
+  {
+    "id": "7",
+    "name": "Tesla Model S",
+    "year": 2022,
+    "power": "~1020 hk (Plaid)",
+    "description": "Elektrisk raket — imponerande acceleration och räckvidd.",
+    "image": "assets/img/ComingSoon.jpg"
+  },
+  {
+    "id": "8",
+    "name": "Subaru WRX STI",
+    "year": 2018,
+    "power": "310 hk",
+    "description": "Rallyinspirerad hjälte med fyrhjulsdrift.",
+    "image": "assets/img/ComingSoon.jpg"
+  },
+  {
+    "id": "9",
+    "name": "Lamborghini Huracán",
+    "year": 2021,
+    "power": "610 hk",
+    "description": "Supercar-estetik och vass vägkontakt.",
+    "image": "assets/img/ComingSoon.jpg"
+  }
+]
