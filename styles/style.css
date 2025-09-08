@@ -297,21 +297,6 @@ footer {
   transform: translateY(-2px);
 }
 
-/* MOBILANPASSNING */
-@media (max-width: 767px) {
-  .car-detail-card {
-    padding: 24px 16px;
-    gap: 20px;
-  }
-
-  .car-detail-card h1 {
-    font-size: 1.6rem;
-  }
-
-  .car-detail-card p {
-    font-size: 0.95rem;
-  }
-}
 
 /* ==== FORM SECTIONS ==== */
 .form-section {
@@ -424,4 +409,53 @@ footer {
     padding: 12px;
   }
 
+}
+
+
+/* ==== DESKTOP LAYOUT ==== */
+@media (min-width: 1200px) {
+  body {
+    font-size: 18px;
+    padding: 2rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 kolumner */
+    gap: 2rem;
+  }
+
+  .favorites-list {
+    display: flex;
+    gap: 2rem;
+  }
+
+  .car-card {
+    max-width: 350px;
+  }
+}
+/* ==== MOBIL LAYOUT ==== */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+    padding: 0.5rem;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr; 
+  }
+
+  .favorites-list {
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 1rem;
+  }
+
+  .car-card {
+    flex: 0 0 80%; /* korten blir stora men scrollbara */
+  }
 }
